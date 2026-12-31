@@ -1,0 +1,33 @@
+{
+  "resets": [
+    3400002301,
+    3400002302
+  ],
+  "entry_m": 7.1,
+  "methods": [
+    "alip-fb",
+    "fourier-lip",
+    "alip-pdpi",
+    "alip-mpc",
+    "ppo",
+    "ddpg",
+    "td3",
+    "sac",
+    "zero-ppo",
+    "zero-ddpg",
+    "zero-td3",
+    "zero-sac"
+  ],
+  "variants": [
+    "original",
+    "optimized"
+  ],
+  "surfaces": {
+    "rough-c": 3300002301,
+    "rough-d": 3300002302,
+    "rough-e": 3300002303,
+    "rough-a": 3300002304,
+    "rough-b": 3300002305,
+    "rough-f": 3300002306
+  }
+}

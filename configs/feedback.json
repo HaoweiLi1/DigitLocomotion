@@ -1,0 +1,44 @@
+{
+  "straight_alip": {
+    "sample_seconds": 0.02,
+    "ramp_seconds": 2.0,
+    "filter_seconds": 0.6,
+    "speed_gain": 1.5,
+    "speed_kp": 0.3,
+    "speed_ki_per_s": 0.1,
+    "speed_correction_limit": 0.8,
+    "heading_kp": 0.5,
+    "heading_kd_s": 0.04,
+    "yaw_limit_rad": 0.04,
+    "lateral_kp": 0.6,
+    "lateral_kv": 0.5,
+    "lateral_limit_m_s": 0.15
+  },
+  "straight_fourier": {
+    "sample_seconds": 0.02,
+    "ramp_seconds": 2.0,
+    "filter_seconds": 0.6,
+    "speed_gain": 1.5,
+    "speed_kp": 0.3,
+    "speed_ki_per_s": 0.1,
+    "speed_correction_limit": 0.8,
+    "heading_kp": 1.5,
+    "heading_kd_s": 0.12,
+    "yaw_limit_rad": 0.2,
+    "lateral_kp": 0.6,
+    "lateral_kv": 0.5,
+    "lateral_limit_m_s": 0.15
+  },
+  "path_feedback_v4": {
+    "position_gain": 0.6,
+    "velocity_gain": 0.5,
+    "max_lateral_velocity": 0.15
+  },
+  "classical": {
+    "heading_kp": 0.5,
+    "heading_kd_s": 0.04,
+    "speed_feedforward_m_s": 0.5,
+    "speed_kp": 0.3,
+    "speed_ki_per_s": 0.1
+  }
+}

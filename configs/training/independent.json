@@ -1,0 +1,94 @@
+{
+  "flat_schedule": "training/curriculum-schedule.json",
+  "course": "terrain/traversal.json",
+  "force_n": {
+    "left": [
+      50,
+      75,
+      100
+    ],
+    "right": [
+      50,
+      75
+    ],
+    "forward": [
+      50,
+      75,
+      100
+    ],
+    "backward": [
+      50,
+      75
+    ]
+  },
+  "blocks": [
+    {
+      "stage": "flat",
+      "repeat": 48,
+      "scenes": [
+        "flat"
+      ]
+    },
+    {
+      "stage": "recovery",
+      "repeat": 18,
+      "scenes": [
+        "flat",
+        "push",
+        "push",
+        "push"
+      ]
+    },
+    {
+      "stage": "entry",
+      "repeat": 4,
+      "scenes": [
+        "flat",
+        "push",
+        "intro-rough",
+        "intro-slope"
+      ]
+    },
+    {
+      "stage": "mixed",
+      "repeat": 24,
+      "scenes": [
+        "flat",
+        "push",
+        "push",
+        "graded",
+        "graded",
+        "graded",
+        "graded"
+      ]
+    }
+  ],
+  "mode": "independent",
+  "graded": "terrain/graded.json",
+  "levels": {
+    "field": [
+      1,
+      2
+    ],
+    "wave": [
+      1,
+      1
+    ],
+    "slope": [
+      1,
+      1
+    ],
+    "stairs": [
+      0,
+      0
+    ],
+    "blocks": [
+      1,
+      1
+    ],
+    "mixed": [
+      0,
+      0
+    ]
+  }
+}

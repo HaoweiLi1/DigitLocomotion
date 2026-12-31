@@ -1,0 +1,53 @@
+[
+  {
+    "until_fraction": 0.2,
+    "scenarios": [
+      {
+        "desired_velocity": [
+          2.0,
+          0.0
+        ]
+      },
+      {
+        "desired_velocity": [
+          2.25,
+          0.0
+        ]
+      }
+    ],
+    "decision_weights": [
+      1,
+      1
+    ],
+    "max_episode_steps": 500
+  },
+  {
+    "until_fraction": 1.0,
+    "scenarios": [
+      {
+        "desired_velocity": [
+          2.0,
+          0.0
+        ]
+      },
+      {
+        "desired_velocity": [
+          2.25,
+          0.0
+        ]
+      },
+      {
+        "desired_velocity": [
+          2.5,
+          0.0
+        ]
+      }
+    ],
+    "decision_weights": [
+      1,
+      1,
+      3
+    ],
+    "max_episode_steps": 3000
+  }
+]

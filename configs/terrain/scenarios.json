@@ -1,0 +1,72 @@
+{
+  "bars-2cm": {
+    "desired_velocity": [
+      0.3,
+      0
+    ],
+    "terrain_config": {
+      "kind": "bars",
+      "height": 0.02,
+      "seed": 2801,
+      "length": 4.8
+    }
+  },
+  "bars-4cm": {
+    "desired_velocity": [
+      0.3,
+      0
+    ],
+    "terrain_config": {
+      "kind": "bars",
+      "height": 0.04,
+      "seed": 2807,
+      "length": 4.8
+    }
+  },
+  "flat-0.2mps": {
+    "desired_velocity": [
+      0.2,
+      0
+    ],
+    "terrain_config": {
+      "kind": "flat",
+      "height": 0,
+      "seed": 0
+    }
+  },
+  "flat-0.3mps": {
+    "desired_velocity": [
+      0.3,
+      0
+    ],
+    "terrain_config": {
+      "kind": "flat",
+      "height": 0,
+      "seed": 0
+    }
+  },
+  "rough-2cm": {
+    "desired_velocity": [
+      0.3,
+      0
+    ],
+    "terrain_config": {
+      "kind": "rough",
+      "height": 0.02,
+      "seed": 2803,
+      "length": 4.8
+    }
+  },
+  "rough-4cm": {
+    "desired_velocity": [
+      0.3,
+      0
+    ],
+    "terrain_config": {
+      "kind": "rough",
+      "height": 0.04,
+      "seed": 2819,
+      "length": 4.8
+    }
+  }
+}

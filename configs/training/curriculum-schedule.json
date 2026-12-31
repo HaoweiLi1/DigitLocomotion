@@ -1,0 +1,72 @@
+[
+  {
+    "until_fraction": 1.0,
+    "scenarios": [
+      {
+        "desired_velocity": [
+          1.0,
+          0.0
+        ]
+      },
+      {
+        "desired_velocity": [
+          1.25,
+          0.0
+        ]
+      },
+      {
+        "desired_velocity": [
+          1.5,
+          0.0
+        ]
+      },
+      {
+        "desired_velocity": [
+          1.75,
+          0.0
+        ]
+      },
+      {
+        "desired_velocity": [
+          2.0,
+          0.0
+        ]
+      },
+      {
+        "desired_velocity": [
+          2.25,
+          0.0
+        ]
+      },
+      {
+        "desired_velocity": [
+          2.5,
+          0.0
+        ]
+      },
+      {
+        "desired_velocity": [
+          2.75,
+          0.0
+        ]
+      },
+      {
+        "desired_velocity": [
+          3.0,
+          0.0
+        ]
+      }
+    ],
+    "decision_weights": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1.5,
+      2,
+      2
+    ]
+  }
+]

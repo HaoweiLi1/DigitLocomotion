@@ -1,0 +1,20 @@
+[
+  {
+    "desired_velocity": [
+      1.0,
+      0.0
+    ]
+  },
+  {
+    "desired_velocity": [
+      2.25,
+      0.0
+    ]
+  },
+  {
+    "desired_velocity": [
+      3.0,
+      0.0
+    ]
+  }
+]

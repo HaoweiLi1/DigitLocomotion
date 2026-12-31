@@ -1,0 +1,297 @@
+{
+  "reference": "fourier-straight",
+  "feedback": {
+    "sample_seconds": 0.02,
+    "ramp_seconds": 3.0,
+    "filter_seconds": 0.6,
+    "speed_gain": 1.0,
+    "speed_kp": 0.3,
+    "speed_ki_per_s": 0.25,
+    "speed_correction_limit": 0.8,
+    "heading_kp": 0.5,
+    "heading_kd_s": 0.12,
+    "yaw_limit_rad": 0.04,
+    "lateral_kp": 0.6,
+    "lateral_kv": 0.5,
+    "lateral_limit_m_s": 0.15,
+    "lateral_ki_per_s": 0.3
+  },
+  "control": {
+    "kp": {
+      "kp_hiproll_sw": 500,
+      "kp_hipyaw_sw": 800,
+      "kp_hippitch_sw": 500,
+      "kp_knee_sw": 1000,
+      "kp_toe_sw": 200,
+      "kp_hiproll_st": 1000,
+      "kp_hipyaw_st": 200,
+      "kp_hippitch_st": 1400,
+      "kp_knee_st": 1000,
+      "kp_shoulderroll": 100,
+      "kp_shoulderpitch": 100,
+      "kp_shoulderyaw": 100,
+      "kp_elbow": 100
+    },
+    "kd_ratio": 0.8,
+    "feed_forward_torque": {
+      "u_knee_comp_": 150,
+      "u_hiproll_comp_": 30
+    },
+    "walking_parameters": {
+      "s_clearance_": 0.5,
+      "step_width_": 0.3,
+      "kx_body_": 0.0,
+      "ky_body_": 0.0
+    },
+    "fourier_support_coordination": true,
+    "fourier_height_transition_seconds": 0.48,
+    "whole_body_yaw": {
+      "version": "stance-moment-v1",
+      "kp_nm_per_rad": 280,
+      "kd_nm_s_per_rad": 32,
+      "limit_nm": 45,
+      "load_scale_n": 150.0,
+      "above_speed_m_s": 0.0
+    },
+    "speed_schedule": {
+      "version": "speed-schedule-v1",
+      "standing_start_limit_m_s": 2.5,
+      "settle_s": 6.0,
+      "lateral_recovery": {
+        "trigger_m_s2": 1.0,
+        "steps": 10,
+        "toe_gain_nm_s_per_m": 120,
+        "toe_lever_m": 0.04,
+        "max_width_m": 0.4
+      },
+      "acceleration_m_s2": 0.1,
+      "onset_phase": 0.69,
+      "anchors": [
+        {
+          "speed_m_s": 1.0,
+          "step_period_s": 0.265,
+          "com_height_m": 0.85,
+          "foot_clearance_m": 0.105,
+          "swing_toe_differential_rad": 0.14,
+          "support_knee_offset_rad": -0.005,
+          "landing_toe_offset_rad": -0.02,
+          "step_reach_m": 0.62,
+          "speed_feedforward_m_s": 0.48,
+          "stance_toe_damping_nm_s_per_rad": 4.0,
+          "touchdown_extension_s": 0.009000000000000001
+        },
+        {
+          "speed_m_s": 1.25,
+          "step_period_s": 0.27,
+          "com_height_m": 0.85,
+          "foot_clearance_m": 0.08,
+          "swing_toe_differential_rad": 0.24,
+          "support_knee_offset_rad": -0.01,
+          "landing_toe_offset_rad": -0.02,
+          "step_reach_m": 0.62,
+          "speed_feedforward_m_s": 0.61,
+          "stance_toe_damping_nm_s_per_rad": 0.0,
+          "touchdown_extension_s": 0.0
+        },
+        {
+          "speed_m_s": 1.5,
+          "step_period_s": 0.27,
+          "com_height_m": 0.85,
+          "foot_clearance_m": 0.06,
+          "swing_toe_differential_rad": 0.24,
+          "support_knee_offset_rad": 0.0,
+          "landing_toe_offset_rad": 0.0,
+          "step_reach_m": 0.62,
+          "speed_feedforward_m_s": 0.74,
+          "stance_toe_damping_nm_s_per_rad": 0.0,
+          "touchdown_extension_s": 0.0
+        },
+        {
+          "speed_m_s": 2.0,
+          "step_period_s": 0.24,
+          "com_height_m": 0.85,
+          "foot_clearance_m": 0.06,
+          "swing_toe_differential_rad": 0.24,
+          "support_knee_offset_rad": 0.0,
+          "landing_toe_offset_rad": 0.0,
+          "step_reach_m": 0.62,
+          "speed_feedforward_m_s": 0.77,
+          "stance_toe_damping_nm_s_per_rad": 0.0,
+          "touchdown_extension_s": 0.0
+        },
+        {
+          "speed_m_s": 2.5,
+          "step_period_s": 0.2,
+          "com_height_m": 0.85,
+          "foot_clearance_m": 0.06,
+          "swing_toe_differential_rad": 0.24,
+          "support_knee_offset_rad": 0.0,
+          "landing_toe_offset_rad": 0.0,
+          "step_reach_m": 0.62,
+          "speed_feedforward_m_s": 0.61,
+          "stance_toe_damping_nm_s_per_rad": 0.0,
+          "touchdown_extension_s": 0.0
+        },
+        {
+          "speed_m_s": 3.0,
+          "step_period_s": 0.18,
+          "com_height_m": 0.88,
+          "foot_clearance_m": 0.04,
+          "swing_toe_differential_rad": 0.18,
+          "support_knee_offset_rad": 0.12,
+          "landing_toe_offset_rad": 0.05,
+          "step_reach_m": 0.68,
+          "speed_feedforward_m_s": 0.62,
+          "stance_toe_damping_nm_s_per_rad": 0.0,
+          "touchdown_extension_s": 0.0
+        }
+      ]
+    }
+  },
+  "uneven_ground": {
+    "step_width_m": 0.23,
+    "anchors": {
+      "1.0": {
+        "support_knee_offset_rad": -0.008,
+        "touchdown_extension_s": 0.01,
+        "min_step_width_m": 0.14,
+        "yaw_damping_nm_s_per_rad": 32,
+        "yaw_limit_nm": 55
+      },
+      "1.25": {
+        "min_step_width_m": 0.1,
+        "yaw_damping_nm_s_per_rad": 32,
+        "yaw_limit_nm": 45
+      },
+      "1.5": {
+        "min_step_width_m": 0.1,
+        "yaw_damping_nm_s_per_rad": 32,
+        "yaw_limit_nm": 45
+      },
+      "2.0": {
+        "min_step_width_m": 0.1,
+        "yaw_damping_nm_s_per_rad": 32,
+        "yaw_limit_nm": 45
+      },
+      "2.5": {
+        "min_step_width_m": 0.1,
+        "yaw_damping_nm_s_per_rad": 32,
+        "yaw_limit_nm": 45
+      },
+      "3.0": {
+        "min_step_width_m": 0.1,
+        "yaw_damping_nm_s_per_rad": 32,
+        "yaw_limit_nm": 45
+      }
+    }
+  },
+  "demo_control": {
+    "kp": {
+      "kp_hiproll_sw": 500,
+      "kp_hipyaw_sw": 800,
+      "kp_hippitch_sw": 500,
+      "kp_knee_sw": 1000,
+      "kp_toe_sw": 200,
+      "kp_hiproll_st": 1000,
+      "kp_hipyaw_st": 200,
+      "kp_hippitch_st": 1400,
+      "kp_knee_st": 1000,
+      "kp_shoulderroll": 100,
+      "kp_shoulderpitch": 100,
+      "kp_shoulderyaw": 100,
+      "kp_elbow": 100
+    },
+    "kd_ratio": 0.8,
+    "feed_forward_torque": {
+      "u_knee_comp_": 150,
+      "u_hiproll_comp_": 30
+    },
+    "walking_parameters": {
+      "s_clearance_": 0.5,
+      "step_width_": 0.3,
+      "kx_body_": 0.0,
+      "ky_body_": 0.0
+    },
+    "fourier_support_coordination": true,
+    "fourier_height_transition_seconds": 0.48,
+    "whole_body_yaw": {
+      "version": "stance-moment-v1",
+      "kp_nm_per_rad": 280,
+      "kd_nm_s_per_rad": 32,
+      "limit_nm": 45,
+      "load_scale_n": 150.0,
+      "above_speed_m_s": 0.0
+    },
+    "speed_schedule": {
+      "version": "speed-schedule-v1",
+      "standing_start_limit_m_s": 2.5,
+      "settle_s": 6.0,
+      "lateral_recovery": {
+        "trigger_m_s2": 1.0,
+        "steps": 10,
+        "toe_gain_nm_s_per_m": 120,
+        "toe_lever_m": 0.04,
+        "max_width_m": 0.4
+      },
+      "acceleration_m_s2": 0.1,
+      "onset_phase": 0.69,
+      "anchors": [
+        {
+          "speed_m_s": 1.0,
+          "step_period_s": 0.27,
+          "com_height_m": 0.85,
+          "foot_clearance_m": 0.06,
+          "swing_toe_differential_rad": 0.24,
+          "support_knee_offset_rad": 0.0,
+          "landing_toe_offset_rad": 0.0,
+          "step_reach_m": 0.62,
+          "speed_feedforward_m_s": 0.48
+        },
+        {
+          "speed_m_s": 1.5,
+          "step_period_s": 0.27,
+          "com_height_m": 0.85,
+          "foot_clearance_m": 0.06,
+          "swing_toe_differential_rad": 0.24,
+          "support_knee_offset_rad": 0.0,
+          "landing_toe_offset_rad": 0.0,
+          "step_reach_m": 0.62,
+          "speed_feedforward_m_s": 0.74
+        },
+        {
+          "speed_m_s": 2.0,
+          "step_period_s": 0.24,
+          "com_height_m": 0.85,
+          "foot_clearance_m": 0.06,
+          "swing_toe_differential_rad": 0.24,
+          "support_knee_offset_rad": 0.0,
+          "landing_toe_offset_rad": 0.0,
+          "step_reach_m": 0.62,
+          "speed_feedforward_m_s": 0.77
+        },
+        {
+          "speed_m_s": 2.5,
+          "step_period_s": 0.2,
+          "com_height_m": 0.85,
+          "foot_clearance_m": 0.06,
+          "swing_toe_differential_rad": 0.24,
+          "support_knee_offset_rad": 0.0,
+          "landing_toe_offset_rad": 0.0,
+          "step_reach_m": 0.62,
+          "speed_feedforward_m_s": 0.61
+        },
+        {
+          "speed_m_s": 3.0,
+          "step_period_s": 0.18,
+          "com_height_m": 0.88,
+          "foot_clearance_m": 0.04,
+          "swing_toe_differential_rad": 0.18,
+          "support_knee_offset_rad": 0.12,
+          "landing_toe_offset_rad": 0.05,
+          "step_reach_m": 0.68,
+          "speed_feedforward_m_s": 0.62
+        }
+      ]
+    }
+  }
+}

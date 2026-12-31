@@ -1,0 +1,89 @@
+{
+  "flat_schedule": "training/adaptation-flat.json",
+  "course": "terrain/traversal.json",
+  "force_n": {
+    "left": [
+      50,
+      75
+    ],
+    "right": [
+      50,
+      75
+    ]
+  },
+  "blocks": [
+    {
+      "stage": "retention",
+      "repeat": 3,
+      "scenes": [
+        "flat",
+        "flat",
+        "flat",
+        "flat",
+        "flat",
+        "flat",
+        "flat",
+        "flat",
+        "flat",
+        "push",
+        "push",
+        "push",
+        "push",
+        "graded",
+        "graded",
+        "graded",
+        "graded",
+        "graded",
+        "graded",
+        "graded",
+        "graded",
+        "graded",
+        "graded",
+        "graded",
+        "graded"
+      ],
+      "max_steps": 1750,
+      "push_episodes_per_level": 6
+    }
+  ],
+  "mode": "retention",
+  "graded": "terrain/adaptation.json",
+  "levels": {
+    "field": [
+      1,
+      2
+    ],
+    "wave": [
+      1,
+      2
+    ],
+    "slope": [
+      1,
+      2
+    ],
+    "stairs": [
+      1,
+      2
+    ],
+    "blocks": [
+      1,
+      2
+    ],
+    "mixed": [
+      1,
+      1
+    ]
+  },
+  "episode_offset": 216,
+  "draws": {
+    "hold": 4,
+    "approach": 12,
+    "recovery": 40,
+    "terrain": 40
+  },
+  "parents": {
+    "sac": "models/checkpoints/sac.pt",
+    "td3": "models/checkpoints/auxiliary/td3-adapted.pt",
+    "ddpg": "models/checkpoints/ddpg.pt"
+  }
+}

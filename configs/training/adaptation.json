@@ -1,0 +1,96 @@
+{
+  "flat_schedule": "training/adaptation-flat.json",
+  "course": "terrain/traversal.json",
+  "force_n": {
+    "left": [
+      50,
+      75,
+      100
+    ],
+    "right": [
+      50,
+      75
+    ],
+    "forward": [
+      50,
+      75,
+      100
+    ],
+    "backward": [
+      50,
+      75
+    ]
+  },
+  "blocks": [
+    {
+      "stage": "flat",
+      "repeat": 16,
+      "scenes": [
+        "flat"
+      ],
+      "max_steps": 1750
+    },
+    {
+      "stage": "recovery",
+      "repeat": 8,
+      "scenes": [
+        "flat",
+        "push",
+        "push",
+        "push"
+      ],
+      "push_episodes_per_level": 12
+    },
+    {
+      "stage": "mixed",
+      "repeat": 24,
+      "scenes": [
+        "flat",
+        "push",
+        "push",
+        "graded",
+        "graded",
+        "graded",
+        "graded"
+      ]
+    }
+  ],
+  "mode": "independent",
+  "graded": "terrain/adaptation.json",
+  "levels": {
+    "field": [
+      1,
+      2
+    ],
+    "wave": [
+      1,
+      2
+    ],
+    "slope": [
+      1,
+      2
+    ],
+    "stairs": [
+      1,
+      2
+    ],
+    "blocks": [
+      1,
+      2
+    ],
+    "mixed": [
+      1,
+      1
+    ]
+  },
+  "actor_action_cost": 1.0,
+  "retain_snapshots": [
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    216
+  ]
+}

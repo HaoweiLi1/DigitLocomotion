@@ -1,0 +1,19 @@
+build*/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+*.so
+*.o
+*.egg-info/
+*.pt
+*.pth
+outputs/
+runs/
+MUJOCO_LOG.TXT
+.DS_Store
+.vscode/
+
+# Selected policy weights, one directory per result, and the test fixture.
+!models/checkpoints/**/*.pt
+!tests/data/*.pt

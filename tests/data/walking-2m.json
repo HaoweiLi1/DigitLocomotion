@@ -1,0 +1,32 @@
+{
+  "kp": {
+    "kp_hiproll_sw": 500,
+    "kp_hipyaw_sw": 800,
+    "kp_hippitch_sw": 500,
+    "kp_knee_sw": 1000,
+    "kp_toe_sw": 200,
+    "kp_hiproll_st": 800,
+    "kp_hipyaw_st": 800,
+    "kp_hippitch_st": 800,
+    "kp_knee_st": 1000,
+    "kp_shoulderroll": 100,
+    "kp_shoulderpitch": 100,
+    "kp_shoulderyaw": 100,
+    "kp_elbow": 100
+  },
+  "kd_ratio": 0.8,
+  "feed_forward_torque": {
+    "u_knee_comp_": 150,
+    "u_hiproll_comp_": 30
+  },
+  "walking_parameters": {
+    "time_step_period_": 0.24,
+    "zH_": 0.95,
+    "z_clearance_": 0.1,
+    "s_clearance_": 0.5,
+    "step_width_": 0.3,
+    "kx_body_": 0.0,
+    "ky_body_": 0.0,
+    "first_step_scale_": 0.5
+  }
+}

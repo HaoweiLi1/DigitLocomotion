@@ -1,0 +1,9 @@
+{
+  "width": 2.0,
+  "gap": 0.8,
+  "parts": [
+    {"kind": "rough", "height": 0.02, "spacing": 0.30, "length": 2.4},
+    {"kind": "slope", "angle_deg": 2.0, "length": 2.0, "plateau": 0.8, "descend": true},
+    {"kind": "stairs", "rise": 0.02, "tread": 0.30, "steps": 4, "plateau": 0.9, "descend": true}
+  ]
+}
